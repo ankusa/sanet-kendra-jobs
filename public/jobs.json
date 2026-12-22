@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:44:35.066Z",
+  "generatedAt": "2026-12-22T19:58:34.807Z",
   "notice": "Discovery index only. Verify every vacancy with the recruiting organization.",
   "jobs": [
     {
@@ -1455,6 +1455,162 @@
       "collectedAt": "2026-12-18T06:56:14.043Z"
     },
     {
+      "id": "Sarkari CSC-https://sarkaricsc.com/haryana-pwd-bharti-2027/",
+      "title": "Haryana PWD Bharti 2027: 130 पद, 12 जनवरी तक करें ऑफलाइन आवेदन",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/haryana-pwd-bharti-2027/",
+      "href": "https://sarkaricsc.com/haryana-pwd-bharti-2027/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/ucil-vacancy-2026-27/",
+      "title": "UCIL Vacancy 2026-27 : 146 पदों पर भर्ती, 7 जनवरी तक करें आवेदन",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/ucil-vacancy-2026-27/",
+      "href": "https://sarkaricsc.com/ucil-vacancy-2026-27/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/jipmer-senior-resident-vacancy-2026/",
+      "title": "JIPMER Senior Resident Vacancy 2026 : ₹1.30 लाख सैलरी, 4 जनवरी तक आवेदन",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/jipmer-senior-resident-vacancy-2026/",
+      "href": "https://sarkaricsc.com/jipmer-senior-resident-vacancy-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/hppsc-allied-services-vacancy-2026/",
+      "title": "HPPSC Allied Services Vacancy 2026 : ग्रेजुएट युवाओं के लिए 52 सरकारी पदों पर भर्ती",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/hppsc-allied-services-vacancy-2026/",
+      "href": "https://sarkaricsc.com/hppsc-allied-services-vacancy-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/barc-scientific-officer-vacancy-2027/",
+      "title": "BARC Scientific Officer Vacancy 2027 : आवेदन शुरू, 12 जनवरी तक करें अप्लाई",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/barc-scientific-officer-vacancy-2027/",
+      "href": "https://sarkaricsc.com/barc-scientific-officer-vacancy-2027/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/ranchi-university-bharti-2026/",
+      "title": "Ranchi University Bharti 2026: ग्रेजुएट पास के लिए 123 पदों पर भर्ती, आवेदन शुरू",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/ranchi-university-bharti-2026/",
+      "href": "https://sarkaricsc.com/ranchi-university-bharti-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/rpcau-vacancy-2026/",
+      "title": "RPCAU Vacancy 2026: 42 पदों पर निकली भर्ती, आवेदन शुरू",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/rpcau-vacancy-2026/",
+      "href": "https://sarkaricsc.com/rpcau-vacancy-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/high-court-of-gujarat-vacancy-2026/",
+      "title": "High Court of Gujarat Vacancy 2026 : 74 पदों पर भर्ती, ₹1,42,400 तक मिलेगी सैलरी",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/high-court-of-gujarat-vacancy-2026/",
+      "href": "https://sarkaricsc.com/high-court-of-gujarat-vacancy-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/gujarat-high-court-vacancy-2026stenographer-grade-ii/",
+      "title": "Gujarat High Court Vacancy 2026: ग्रेजुएट पास के लिए 58 पदों पर स्टेनोग्राफर भर्ती",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/gujarat-high-court-vacancy-2026stenographer-grade-ii/",
+      "href": "https://sarkaricsc.com/gujarat-high-court-vacancy-2026stenographer-grade-ii/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/gmc-baramati-vacancy-2026-out/",
+      "title": "GMC Baramati Vacancy 2026: ₹2 लाख तक मिलेगी सैलरी, आवेदन शुरू",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/gmc-baramati-vacancy-2026-out/",
+      "href": "https://sarkaricsc.com/gmc-baramati-vacancy-2026-out/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/msetcl-assistant-engineer-vacancy-2026/",
+      "title": "MSETCL Assistant Engineer Vacancy 2026: 307 पदों पर भर्ती, जानें?",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/msetcl-assistant-engineer-vacancy-2026/",
+      "href": "https://sarkaricsc.com/msetcl-assistant-engineer-vacancy-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/stenographer-grade-i-vacancy-2026/",
+      "title": "Stenographer Grade-I Vacancy 2026 : आवेदन शुरू, जानें योग्यता और सैलरी",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/stenographer-grade-i-vacancy-2026/",
+      "href": "https://sarkaricsc.com/stenographer-grade-i-vacancy-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
+      "id": "Sarkari CSC-https://sarkaricsc.com/dharamputra-college-bharti-2026/",
+      "title": "Dharamputra College Bharti 2026: टीचिंग और नॉन टीचिंग भर्ती, आवेदन शुरू",
+      "source": "Sarkari CSC",
+      "sourceUrl": "https://sarkaricsc.com/dharamputra-college-bharti-2026/",
+      "href": "https://sarkaricsc.com/dharamputra-college-bharti-2026/",
+      "qualification": "See notification",
+      "location": "All India / State-wise",
+      "lastDate": "See notification",
+      "verification": "needs-review",
+      "collectedAt": "2026-12-22T19:58:34.805Z"
+    },
+    {
       "id": "Sarkari CSC-https://sarkaricsc.com/up-anganwadi-bharti-2026-vacancy-out/",
       "title": "UP Anganwadi Bharti 2026 Notification Out : 6000+ पद, 12वीं पास, जाने?",
       "source": "Sarkari CSC",
@@ -1464,7 +1620,7 @@
       "location": "Uttar Pradesh",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/sbi-rajbhasha-adhikari-online-form-2026/",
@@ -1476,7 +1632,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/coast-guard-assistant-commandant-vacancy-2026/",
@@ -1488,7 +1644,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/gujarat-high-court-vacancy-2026/",
@@ -1500,7 +1656,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/lssssb-vacancy-2026/",
@@ -1512,7 +1668,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/sail-bhilai-vacancy-2026/",
@@ -1524,7 +1680,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/beed-kotwal-bharti-2026/",
@@ -1536,7 +1692,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/mahavitaran-latur-vacancy-2026/",
@@ -1548,7 +1704,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/himachal-pradesh-clerk-vacancy-2027/",
@@ -1560,7 +1716,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/ippb-vacancy-2027/",
@@ -1572,7 +1728,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/nabard-assistant-manager-vacancy-2026/",
@@ -1584,7 +1740,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/air-force-school-bani-camp-bharti-2027/",
@@ -1596,7 +1752,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/hprca-assistant-forest-guards-bharti-2027/",
@@ -1608,7 +1764,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bsf-deputy-commandant-vacancy-2026/",
@@ -1620,7 +1776,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/aai-support-staff-vacancy-2026/",
@@ -1632,7 +1788,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/rrb-group-d-vacancy-2026-out/",
@@ -1644,7 +1800,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.805Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bihar-engineer-vacancy-2026/",
@@ -1656,7 +1812,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/erandol-police-patil-vacancy-2026/",
@@ -1668,7 +1824,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/esic-ranchi-vacancy-2026/",
@@ -1680,7 +1836,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.062Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/police-patil-vacancy-2026/",
@@ -1692,7 +1848,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/mission-vatsalya-vacancy-2026/",
@@ -1704,7 +1860,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/collector-office-kotwal-vacancy-2026/",
@@ -1716,7 +1872,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/iocl-digboi-apprentice-vacancy-2026/",
@@ -1728,7 +1884,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bahraich-arp-vacancy-2026/",
@@ -1740,7 +1896,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/csir-cimfr-vacancy-2026/",
@@ -1752,7 +1908,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/cgssb-group-4-vacancy-2026/",
@@ -1764,7 +1920,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/itpo-vacancy-2026/",
@@ -1776,7 +1932,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/indian-navy-vacancy-2026-27/",
@@ -1788,7 +1944,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/csc-district-coordinator-bharti-2026/",
@@ -1800,7 +1956,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/railway-vacancy-2026/",
@@ -1812,7 +1968,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/nehu-guest-faculty-vacancy-2026/",
@@ -1824,7 +1980,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/kea-ao-aao-vacancy-2026-out/",
@@ -1836,7 +1992,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/high-court-system-assistant-vacancy-2026/",
@@ -1848,7 +2004,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/duvasu-vacancy-2026/",
@@ -1860,7 +2016,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/up-roadways-driver-vacancy-2026/",
@@ -1872,7 +2028,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/iim-sambalpur-vacancy-2026/",
@@ -1884,7 +2040,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/aiims-delhi-vacancy-2027/",
@@ -1896,7 +2052,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/nmdc-junior-engineer-vacancy-2026/",
@@ -1908,7 +2064,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/ukmssb-nursing-tutor-vacancy-2026/",
@@ -1920,7 +2076,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/nmdc-maintenance-assistant-vacancy-2026/",
@@ -1932,7 +2088,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/pstcl-apprentice-vacancy-2026-out/",
@@ -1944,7 +2100,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/asrb-icar-vacancy-2026/",
@@ -1956,7 +2112,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/iocl-haldia-refinery-vacancy-2026/",
@@ -1968,7 +2124,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/up-police-vacancy-2027/",
@@ -1980,7 +2136,7 @@
       "location": "Uttar Pradesh",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/uttar-pradesh-upsrlm-bharti-2026/",
@@ -1992,7 +2148,7 @@
       "location": "Uttar Pradesh",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/akola-kotwal-vacancy-2026/",
@@ -2004,7 +2160,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/mpsc-high-school-teacher-vacancy-2026/",
@@ -2016,7 +2172,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/upessc-up-tgt-vacancy-2026/",
@@ -2028,7 +2184,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/gsssb-technical-assistant-vacancy-2026/",
@@ -2040,7 +2196,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/tmc-vacancy-2026-tata-memorial-centre/",
@@ -2052,7 +2208,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/pgich-noida-vacancy-2027/",
@@ -2064,7 +2220,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/kmscl-online-form-2026/",
@@ -2076,7 +2232,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/hprca-vacancy-2026-out/",
@@ -2088,7 +2244,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/cgpsc-vacancy-2026-subedar-sub-inspector-cadre-platoon-commander/",
@@ -2100,7 +2256,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/rrc-secr-vacancy-2026/",
@@ -2112,7 +2268,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/gmc-ambikapur-vacancy-2026/",
@@ -2124,7 +2280,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/sjvn-apprentice-vacancy-2026-out/",
@@ -2136,7 +2292,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/mazagon-dock-apprentice-vacancy-2026-27/",
@@ -2148,7 +2304,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/rcfl-vacancy-2026/",
@@ -2160,7 +2316,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/csir-nbri-bharti-2026/",
@@ -2172,7 +2328,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/kptcl-vacancy-2027/",
@@ -2184,7 +2340,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bavmc-vacancy-2026/",
@@ -2196,7 +2352,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/maha-metro-vacancy-2026/",
@@ -2208,7 +2364,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/mahatransco-vacancy-2026/",
@@ -2220,7 +2376,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/cg-vyapam-sub-engineer-vacancy-2026/",
@@ -2232,7 +2388,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/goa-ssc-vacancy-2026-out/",
@@ -2244,7 +2400,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bihar-home-guard-vacancy-2026-out/",
@@ -2256,7 +2412,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/army-base-workshop-vacancy-2026/",
@@ -2268,7 +2424,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/tits-bhiwani-vacancy-2026/",
@@ -2280,7 +2436,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.063Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/rrc-er-apprentice-vacancy-2026/",
@@ -2292,7 +2448,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/samagra-shiksha-kalahandi-vacancy-2026-27/",
@@ -2304,7 +2460,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/pspcl-vacancy-2026-new/",
@@ -2316,7 +2472,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/gram-rozgar-sahayak-vacancy-2026-cg/",
@@ -2328,7 +2484,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bank-of-maharashtra-vacancy-2026/",
@@ -2340,7 +2496,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bgssl-2313-vacancy-2026/",
@@ -2352,7 +2508,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/jammu-university-vacancy-2026/",
@@ -2364,7 +2520,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/grid-india-apprentice-vacancy-2026/",
@@ -2376,7 +2532,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/echs-joshimath-vacancy-2026/",
@@ -2388,7 +2544,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/pgimer-group-b-c-vacancy-2026/",
@@ -2400,7 +2556,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/jmi-vacancy-2026/",
@@ -2412,7 +2568,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/nhpc-apprentice-vacancy-2026/",
@@ -2424,7 +2580,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     },
     {
       "id": "Sarkari CSC-https://sarkaricsc.com/bhairamgarh-rojgar-sahayak-bharti-2026/",
@@ -2436,151 +2592,7 @@
       "location": "All India / State-wise",
       "lastDate": "See notification",
       "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/jharkhand-civil-court-bharti-2026/",
-      "title": "Jharkhand Civil Court Bharti 2026 : ₹56,900 तक वेतन, आवेदन शुरू",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/jharkhand-civil-court-bharti-2026/",
-      "href": "https://sarkaricsc.com/jharkhand-civil-court-bharti-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/csir-cbri-technician-online-form-2026/",
-      "title": "CSIR-CBRI Technician Online Form 2026: 10वीं + ITI पास युवाओं के लिए सरकारी नौकरी,",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/csir-cbri-technician-online-form-2026/",
-      "href": "https://sarkaricsc.com/csir-cbri-technician-online-form-2026/",
-      "qualification": "ITI",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/railway-atvm-facilitator-vacancy-2026/",
-      "title": "Railway ATVM Facilitator Vacancy 2026 : 112 पदों पर भर्ती, 29 दिसंबर तक आवेदन",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/railway-atvm-facilitator-vacancy-2026/",
-      "href": "https://sarkaricsc.com/railway-atvm-facilitator-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/rrc-secr-sports-quota-vacancy-2026/",
-      "title": "RRC SECR Sports Quota Vacancy 2026 : 10वीं से ग्रेजुएशन पास खिलाड़ियों को मौका",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/rrc-secr-sports-quota-vacancy-2026/",
-      "href": "https://sarkaricsc.com/rrc-secr-sports-quota-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/nielit-delhi-vacancy-2026/",
-      "title": "NIELIT Delhi Vacancy 2026 : 45 पदों पर भर्ती, आवेदन शुरू",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/nielit-delhi-vacancy-2026/",
-      "href": "https://sarkaricsc.com/nielit-delhi-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/ncw-vacancy-2026/",
-      "title": "NCW Vacancy 2026 : 21 पदों पर नौकरी का मौका, सैलरी ₹2 लाख तक",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/ncw-vacancy-2026/",
-      "href": "https://sarkaricsc.com/ncw-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/ucms-senior-resident-vacancy-2026/",
-      "title": "UCMS Senior Resident Vacancy 2026 : 43 पद खाली, ₹67,700 तक शुरुआती वेतन",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/ucms-senior-resident-vacancy-2026/",
-      "href": "https://sarkaricsc.com/ucms-senior-resident-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/iiit-kota-non-teaching-vacancy-2026/",
-      "title": "IIIT Kota Non Teaching Vacancy 2026 : 10वीं, ग्रेजुएशन और अन्य योग्यताओं के लिए नौकरी",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/iiit-kota-non-teaching-vacancy-2026/",
-      "href": "https://sarkaricsc.com/iiit-kota-non-teaching-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/iiit-kota-faculty-vacancy-2026/",
-      "title": "IIIT Kota Faculty Vacancy 2026 : आवेदन शुरू, जानें योग्यता और सैलरी",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/iiit-kota-faculty-vacancy-2026/",
-      "href": "https://sarkaricsc.com/iiit-kota-faculty-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/sainik-bank-junior-officer-vacancy-2026/",
-      "title": "Sainik Bank Junior Officer Vacancy 2026 : 43 पदों पर ऑनलाइन आवेदन शुरू, जानें?",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/sainik-bank-junior-officer-vacancy-2026/",
-      "href": "https://sarkaricsc.com/sainik-bank-junior-officer-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/supaul-rojgar-mela-2026/",
-      "title": "Supaul Rojgar Mela 2026 : 63 पदों पर भर्ती, 14 दिसंबर को इंटरव्यू",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/supaul-rojgar-mela-2026/",
-      "href": "https://sarkaricsc.com/supaul-rojgar-mela-2026/",
-      "qualification": "12th Pass",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
-    },
-    {
-      "id": "Sarkari CSC-https://sarkaricsc.com/pdunippd-vacancy-2026/",
-      "title": "PDUNIPPD Vacancy 2026: 100 पदों पर निकली भर्ती, आवेदन शुरू",
-      "source": "Sarkari CSC",
-      "sourceUrl": "https://sarkaricsc.com/pdunippd-vacancy-2026/",
-      "href": "https://sarkaricsc.com/pdunippd-vacancy-2026/",
-      "qualification": "See notification",
-      "location": "All India / State-wise",
-      "lastDate": "See notification",
-      "verification": "needs-review",
-      "collectedAt": "2026-12-22T07:44:35.064Z"
+      "collectedAt": "2026-12-22T19:58:34.806Z"
     }
   ]
 }
